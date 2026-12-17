@@ -1,55 +1,55 @@
 {
- "atualizado": "2026-12-17T17:42:38.781511+00:00",
+ "atualizado": "2026-12-17T18:50:34.700884+00:00",
  "itens": {
   "ibov": {
-   "valor": "165.201 pts",
-   "variacao": "+0,97%",
-   "ref": "17/12 14:27"
+   "valor": "165.047 pts",
+   "variacao": "+0,88%",
+   "ref": "17/12 15:35"
   },
   "usd": {
-   "valor": "R$ 5,7016",
-   "variacao": "-1,38%",
-   "ref": "17/12 14:42"
+   "valor": "R$ 5,6768",
+   "variacao": "-1,81%",
+   "ref": "17/12 15:50"
   },
   "eur": {
-   "valor": "R$ 6,1083",
-   "variacao": "-1,72%",
-   "ref": "17/12 14:40"
+   "valor": "R$ 6,0885",
+   "variacao": "-2,04%",
+   "ref": "17/12 15:45"
   },
   "sp500": {
-   "valor": "7.170,28",
-   "variacao": "+2,81%",
-   "ref": "17/12 14:42"
+   "valor": "7.176,29",
+   "variacao": "+2,90%",
+   "ref": "17/12 15:50"
   },
   "nasdaq": {
-   "valor": "24.313,96",
-   "variacao": "+3,69%",
-   "ref": "17/12 14:42"
+   "valor": "24.369,20",
+   "variacao": "+3,93%",
+   "ref": "17/12 15:50"
   },
   "dow": {
-   "valor": "48.866,48",
-   "variacao": "+1,98%",
-   "ref": "17/12 14:42"
+   "valor": "48.837,74",
+   "variacao": "+1,92%",
+   "ref": "17/12 15:50"
   },
   "ouro": {
-   "valor": "US$ 3.714,80",
-   "variacao": "+2,09%",
-   "ref": "17/12 14:32"
+   "valor": "US$ 3.723,00",
+   "variacao": "+2,31%",
+   "ref": "17/12 15:40"
   },
   "brent": {
-   "valor": "US$ 87,30",
-   "variacao": "+1,30%",
-   "ref": "17/12 14:32"
+   "valor": "US$ 87,29",
+   "variacao": "+1,29%",
+   "ref": "17/12 15:38"
   },
   "btc": {
-   "valor": "US$ 46.138",
-   "variacao": "+4,89%",
-   "ref": "17/12 14:41"
+   "valor": "US$ 46.148",
+   "variacao": "+4,91%",
+   "ref": "17/12 15:50"
   },
   "cme": {
-   "valor": "R$ 5,7094",
+   "valor": "R$ 5,6915",
    "variacao": "",
-   "ref": "6L: US$ 0,1752"
+   "ref": "6L: US$ 0,1757"
   },
   "cmemax": {
    "valor": "R$ 5,7770",
@@ -67,9 +67,9 @@
    "ref": "27/01/2027"
   },
   "selicef": {
-   "valor": "13,65% a.a.",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "16/12/2026"
+   "ref": ""
   },
   "cdi": {
    "valor": "13,65% a.a.",
@@ -92,9 +92,9 @@
    "ref": "01/11/2026"
   },
   "ipcaa": {
-   "valor": "indisponível",
+   "valor": "4,47%",
    "variacao": "",
-   "ref": ""
+   "ref": "até 11/2026"
   },
   "focusipca26": {
    "valor": "5,20%",
