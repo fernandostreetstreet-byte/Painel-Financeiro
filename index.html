@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Painel do Mercado Financeiro</title>
+<meta name="claude:search" content="Painel com os principais dados do mercado financeiro: Ibovespa, dólar, euro, Selic, CDI, IPCA, S&P 500, Nasdaq, Dow Jones, ouro, petróleo Brent, Bitcoin e o futuro do real brasileiro na CME (máxima e mínima da madrugada). Um botão busca as cotações mais recentes na web e mostra valor, variação e fontes. Visual de dashboard financeiro em cartões, claro e escuro.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#14181f;--muted:#6a7380;--line:#e3e6eb;--up:#0a8a4a;--down:#c62f2f;--accent:#1d4ed8;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1116;--card:#171b22;--text:#eceff4;--muted:#8f99a8;--line:#262c36;--up:#3ddc84;--down:#ff6b6b;--accent:#6c9cff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1116;--card:#171b22;--text:#eceff4;--muted:#8f99a8;--line:#262c36;--up:#3ddc84;--down:#ff6b6b;--accent:#6c9cff;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.4}
+main{max-width:980px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:20px}
+h1{font-size:1.5rem;margin:0}
+.sub{color:var(--muted);font-size:.85rem;margin-top:2px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:10px 16px;font-size:.95rem;font-weight:600;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:24px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.name{font-size:.85rem;color:var(--muted)}
+.val{font-size:1.45rem;font-weight:700;margin:4px 0}
+.chg{font-size:.9rem;font-weight:600;min-height:1.2em}
+.up{color:var(--up)}.down{color:var(--down)}
+.ref{font-size:.75rem;color:var(--muted);margin-top:4px;min-height:1em}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:6px 0 4px}.tab{background:var(--card);color:var(--text);border:1px solid var(--line);white-space:nowrap}.tab.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin:10px 0}.row label{font-size:.8rem;color:var(--muted);display:flex;flex-direction:column;gap:4px}input{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px;font-size:1rem;width:130px}#cmelink{color:var(--accent);font-size:.9rem}
+#status{margin:14px 0;font-size:.9rem;color:var(--muted)}
+#src a{color:var(--accent);margin-right:12px;font-size:.85rem}
+footer{margin-top:28px;font-size:.78rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div><h1>Painel do Mercado Financeiro</h1><div class="sub">Principais indicadores do Brasil e do mundo</div></div>
+ <button id="btn" type="button">Recarregar</button>
+</header>
+<div id="status">Carregando dados…</div>
+<div id="root"></div>
+<div id="src"></div>
+<footer>Fontes: Banco Central do Brasil (SGS e Boletim Focus) e Yahoo Finance (cotações e futuro 6L da CME, com atraso). A máxima e a mínima de 21h às 08h (Brasília) são da sessão noturna mais recente já encerrada e convertidas para R$ por US$ (1 ÷ preço do 6L). Dados não oficiais, sem recomendação de investimento.</footer>
+</main>
+<script>
+const GROUPS=[
+ {t:"Brasil",i:[["ibov","Ibovespa"],["usd","Dólar (USD/BRL)"],["eur","Euro (EUR/BRL)"],["selic","Selic (meta)"],["selicef","Selic efetiva"],["cdi","CDI (anual)"],["cdid","CDI (ao dia)"],["ipcam","IPCA (mensal)"],["ipca","IPCA (12 meses)"],["ipcaa","IPCA (acumulado no ano)"]]},
+ {t:"Expectativas do mercado (Boletim Focus)",i:[["focusipca26","IPCA 2026"],["focusipca27","IPCA 2027"],["focusselic26","Selic fim de 2026"],["focusselic27","Selic fim de 2027"],["focuscambio26","Câmbio fim de 2026"],["focuscambio27","Câmbio fim de 2027"],["focuspib26","PIB 2026"],["focuspib27","PIB 2027"]]},
+ {t:"CME – Real brasileiro (futuro 6L)",i:[["cme","Último (R$ por US$)"],["cmemax","Máxima 21h–08h (R$)"],["cmemin","Mínima 21h–08h (R$)"]]},
+ {t:"Mundo",i:[["sp500","S&P 500"],["nasdaq","Nasdaq"],["dow","Dow Jones"]]},
+ {t:"Commodities e cripto",i:[["ouro","Ouro (onça)"],["brent","Petróleo Brent"],["btc","Bitcoin"]]}
+];
+const root=document.getElementById("root"),st=document.getElementById("status"),btn=document.getElementById("btn"),src=document.getElementById("src");
+const cells={};const TABS=[["Brasil",/^Brasil/],["Expectativas",/^Expectativas/],["CME",/^CME/],["Mundo",/^(Mundo|Commodities)/]];const panels={};const bar=document.createElement("div");bar.className="tabs";bar.setAttribute("role","tablist");root.appendChild(bar);
+TABS.forEach(([n])=>{const b=document.createElement("button");b.type="button";b.className="tab";b.textContent=n;b.setAttribute("role","tab");b.addEventListener("click",()=>show(n));bar.appendChild(b);const p=document.createElement("div");p.hidden=true;root.appendChild(p);panels[n]={b:b,p:p}});
+function show(n){Object.keys(panels).forEach(k=>{panels[k].p.hidden=k!==n;panels[k].b.classList.toggle("on",k===n);panels[k].b.setAttribute("aria-selected",String(k===n))})}
+GROUPS.forEach(g=>{
+ const P=panels[TABS.find(x=>x[1].test(g.t))[0]].p;const h=document.createElement("h2");h.textContent=g.t;P.appendChild(h);
+ const gr=document.createElement("div");gr.className="grid";P.appendChild(gr);
+ g.i.forEach(([id,nome])=>{
+  const c=document.createElement("div");c.className="card";
+  c.innerHTML='<div class="name"></div><div class="val">—</div><div class="chg"></div><div class="ref"></div>';
+  c.querySelector(".name").textContent=nome;gr.appendChild(c);cells[id]=c;
+ });
+});
+show("Brasil");const ids=Object.keys(cells);
+const MK="cme_manual";
+function loadM(){try{return JSON.parse(localStorage.getItem(MK)||"{}")}catch(e){return {}}}
+function saveM(o){try{localStorage.setItem(MK,JSON.stringify(o))}catch(e){}}
+function applyManual(){const m=loadM();["cmemax","cmemin"].forEach(id=>{if(m[id]){const c=cells[id];c.querySelector(".val").textContent=m[id].v;const ch=c.querySelector(".chg");ch.textContent="";ch.className="chg";c.querySelector(".ref").textContent="digitado em "+m[id].d}})}
+
+function cls(v){v=(v||"").trim();return /^\+/.test(v)?"up":/^[-−–]/.test(v)?"down":""}
+async function run(){
+ btn.disabled=true;st.textContent="Carregando dados…";
+ try{
+  const r=await (await fetch("data.json?t="+Date.now())).json();
+  const it=r.itens||{};
+  ids.forEach(id=>{
+   const d=it[id]||{},c=cells[id];
+   c.querySelector(".val").textContent=d.valor||"—";
+   const ch=c.querySelector(".chg");ch.textContent=d.variacao||"";ch.className="chg "+cls(d.variacao);
+   c.querySelector(".ref").textContent=d.ref||"";
+  });
+  st.textContent="Dados gerados em "+new Date(r.atualizado).toLocaleString("pt-BR")+" (atualização automática pelo GitHub).";
+ }catch(e){st.textContent="Não foi possível carregar data.json. Rode o workflow uma vez para gerá-lo."}
+ btn.disabled=false;
+}
+btn.addEventListener("click",run);
+run();
+</script>
+</body>
+</html>
