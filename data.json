@@ -1,55 +1,55 @@
 {
- "atualizado": "2026-12-18T14:52:43.686769+00:00",
+ "atualizado": "2026-12-18T15:43:59.832820+00:00",
  "itens": {
   "ibov": {
-   "valor": "164.151 pts",
-   "variacao": "-0,53%",
-   "ref": "18/12 11:37"
+   "valor": "164.431 pts",
+   "variacao": "-0,36%",
+   "ref": "18/12 12:28"
   },
   "usd": {
-   "valor": "R$ 5,6897",
-   "variacao": "-1,23%",
-   "ref": "18/12 11:52"
+   "valor": "R$ 5,6772",
+   "variacao": "-1,44%",
+   "ref": "18/12 12:43"
   },
   "eur": {
-   "valor": "R$ 6,0746",
-   "variacao": "-1,11%",
-   "ref": "18/12 11:50"
+   "valor": "R$ 6,0597",
+   "variacao": "-1,35%",
+   "ref": "18/12 12:40"
   },
   "sp500": {
-   "valor": "7.225,73",
-   "variacao": "+0,40%",
-   "ref": "18/12 11:52"
+   "valor": "7.255,98",
+   "variacao": "+0,83%",
+   "ref": "18/12 12:43"
   },
   "nasdaq": {
-   "valor": "24.523,53",
-   "variacao": "+0,42%",
-   "ref": "18/12 11:52"
+   "valor": "24.595,27",
+   "variacao": "+0,72%",
+   "ref": "18/12 12:43"
   },
   "dow": {
-   "valor": "49.229,85",
-   "variacao": "+0,52%",
-   "ref": "18/12 11:52"
+   "valor": "49.499,77",
+   "variacao": "+1,07%",
+   "ref": "18/12 12:43"
   },
   "ouro": {
-   "valor": "US$ 3.647,80",
-   "variacao": "-2,32%",
-   "ref": "18/12 11:42"
+   "valor": "US$ 3.653,70",
+   "variacao": "-2,17%",
+   "ref": "18/12 12:33"
   },
   "brent": {
-   "valor": "US$ 87,94",
-   "variacao": "-1,92%",
-   "ref": "18/12 11:41"
+   "valor": "US$ 88,44",
+   "variacao": "-1,36%",
+   "ref": "18/12 12:33"
   },
   "btc": {
-   "valor": "US$ 44.875",
-   "variacao": "+0,23%",
-   "ref": "18/12 11:52"
+   "valor": "US$ 44.859",
+   "variacao": "+0,19%",
+   "ref": "18/12 12:43"
   },
   "cme": {
-   "valor": "R$ 5,6915",
+   "valor": "R$ 5,6850",
    "variacao": "",
-   "ref": "6L: US$ 0,1757"
+   "ref": "6L: US$ 0,1759"
   },
   "cmemax": {
    "valor": "R$ 5,6850",
@@ -62,9 +62,9 @@
    "ref": "6L máx US$ 0,1762 · 17/12 21h a 18/12 08h"
   },
   "selic": {
-   "valor": "indisponível",
+   "valor": "13,75% a.a.",
    "variacao": "",
-   "ref": ""
+   "ref": "27/01/2027"
   },
   "selicef": {
    "valor": "13,65% a.a.",
@@ -77,9 +77,9 @@
    "ref": "17/12/2026"
   },
   "cdid": {
-   "valor": "indisponível",
+   "valor": "0,0508% ao dia",
    "variacao": "",
-   "ref": ""
+   "ref": "17/12/2026"
   },
   "ipcam": {
    "valor": "0,36%",
@@ -92,9 +92,9 @@
    "ref": "01/11/2026"
   },
   "ipcaa": {
-   "valor": "4,47%",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "até 11/2026"
+   "ref": ""
   },
   "focusipca26": {
    "valor": "5,20%",
