@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T01:57:18.910192+00:00",
+ "atualizado": "2026-12-18T02:52:28.652165+00:00",
  "itens": {
   "ibov": {
    "valor": "165.026 pts",
@@ -32,24 +32,24 @@
    "ref": "17/12 19:04"
   },
   "ouro": {
-   "valor": "US$ 3.728,40",
-   "variacao": "+2,46%",
-   "ref": "17/12 22:46"
+   "valor": "US$ 3.698,80",
+   "variacao": "+1,65%",
+   "ref": "17/12 23:42"
   },
   "brent": {
-   "valor": "US$ 87,54",
-   "variacao": "+1,58%",
-   "ref": "17/12 22:44"
+   "valor": "US$ 87,44",
+   "variacao": "+1,46%",
+   "ref": "17/12 23:42"
   },
   "btc": {
-   "valor": "US$ 45.191",
-   "variacao": "+2,73%",
-   "ref": "17/12 22:57"
+   "valor": "US$ 44.413",
+   "variacao": "+0,96%",
+   "ref": "17/12 23:52"
   },
   "cme": {
-   "valor": "R$ 5,6786",
+   "valor": "R$ 5,6818",
    "variacao": "",
-   "ref": "6L: US$ 0,1761"
+   "ref": "6L: US$ 0,1760"
   },
   "cmemax": {
    "valor": "R$ 5,7770",
@@ -72,9 +72,9 @@
    "ref": "17/12/2026"
   },
   "cdi": {
-   "valor": "indisponível",
+   "valor": "13,65% a.a.",
    "variacao": "",
-   "ref": ""
+   "ref": "16/12/2026"
   },
   "cdid": {
    "valor": "0,0508% ao dia",
@@ -92,9 +92,9 @@
    "ref": "01/11/2026"
   },
   "ipcaa": {
-   "valor": "4,47%",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "até 11/2026"
+   "ref": ""
   },
   "focusipca26": {
    "valor": "5,20%",
