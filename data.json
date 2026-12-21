@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T07:27:31.042401+00:00",
+ "atualizado": "2026-12-21T09:05:13.313583+00:00",
  "itens": {
   "ibov": {
    "valor": "165.061 pts",
@@ -32,24 +32,24 @@
    "ref": "18/12 18:40"
   },
   "ouro": {
-   "valor": "US$ 3.664,90",
-   "variacao": "-0,35%",
-   "ref": "21/12 04:17"
+   "valor": "US$ 3.662,50",
+   "variacao": "-0,42%",
+   "ref": "21/12 05:55"
   },
   "brent": {
-   "valor": "US$ 87,62",
-   "variacao": "-2,67%",
-   "ref": "21/12 04:16"
+   "valor": "US$ 87,42",
+   "variacao": "-2,89%",
+   "ref": "21/12 05:54"
   },
   "btc": {
-   "valor": "US$ 45.958",
-   "variacao": "-0,97%",
-   "ref": "21/12 04:27"
+   "valor": "US$ 45.346",
+   "variacao": "-2,28%",
+   "ref": "21/12 06:05"
   },
   "cme": {
-   "valor": "R$ 5,6818",
+   "valor": "R$ 5,6786",
    "variacao": "",
-   "ref": "6L: US$ 0,1760"
+   "ref": "6L: US$ 0,1761"
   },
   "cmemax": {
    "valor": "R$ 5,6850",
@@ -67,14 +67,14 @@
    "ref": "27/01/2027"
   },
   "selicef": {
+   "valor": "13,65% a.a.",
+   "variacao": "",
+   "ref": "18/12/2026"
+  },
+  "cdi": {
    "valor": "indisponível",
    "variacao": "",
    "ref": ""
-  },
-  "cdi": {
-   "valor": "13,65% a.a.",
-   "variacao": "",
-   "ref": "17/12/2026"
   },
   "cdid": {
    "valor": "0,0508% ao dia",
