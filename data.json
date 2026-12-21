@@ -1,55 +1,55 @@
 {
- "atualizado": "2026-12-21T15:54:07.696007+00:00",
+ "atualizado": "2026-12-21T16:53:32.508841+00:00",
  "itens": {
   "ibov": {
-   "valor": "166.086 pts",
-   "variacao": "+0,62%",
-   "ref": "21/12 12:38"
+   "valor": "166.737 pts",
+   "variacao": "+1,02%",
+   "ref": "21/12 13:38"
   },
   "usd": {
-   "valor": "R$ 5,6849",
-   "variacao": "+0,37%",
-   "ref": "21/12 12:53"
+   "valor": "R$ 5,6835",
+   "variacao": "+0,35%",
+   "ref": "21/12 13:53"
   },
   "eur": {
-   "valor": "R$ 6,0854",
-   "variacao": "+0,23%",
-   "ref": "21/12 12:53"
+   "valor": "R$ 6,0762",
+   "variacao": "+0,08%",
+   "ref": "21/12 13:53"
   },
   "sp500": {
-   "valor": "7.356,54",
-   "variacao": "+0,76%",
-   "ref": "21/12 12:53"
+   "valor": "7.325,66",
+   "variacao": "+0,33%",
+   "ref": "21/12 13:53"
   },
   "nasdaq": {
-   "valor": "25.019,54",
-   "variacao": "+0,53%",
-   "ref": "21/12 12:53"
+   "valor": "24.912,89",
+   "variacao": "+0,10%",
+   "ref": "21/12 13:53"
   },
   "dow": {
-   "valor": "49.860,97",
-   "variacao": "+0,58%",
-   "ref": "21/12 12:53"
+   "valor": "49.702,62",
+   "variacao": "+0,26%",
+   "ref": "21/12 13:53"
   },
   "ouro": {
-   "valor": "US$ 3.640,50",
-   "variacao": "-1,02%",
-   "ref": "21/12 12:43"
+   "valor": "US$ 3.643,30",
+   "variacao": "-0,94%",
+   "ref": "21/12 13:43"
   },
   "brent": {
-   "valor": "US$ 88,34",
-   "variacao": "-1,87%",
-   "ref": "21/12 12:43"
+   "valor": "US$ 88,00",
+   "variacao": "-2,24%",
+   "ref": "21/12 13:43"
   },
   "btc": {
-   "valor": "US$ 45.128",
-   "variacao": "-2,75%",
-   "ref": "21/12 12:53"
+   "valor": "US$ 45.234",
+   "variacao": "-2,53%",
+   "ref": "21/12 13:53"
   },
   "cme": {
-   "valor": "R$ 5,6915",
+   "valor": "R$ 5,6883",
    "variacao": "",
-   "ref": "6L: US$ 0,1757"
+   "ref": "6L: US$ 0,1758"
   },
   "cmemax": {
    "valor": "R$ 5,6867",
@@ -67,9 +67,9 @@
    "ref": "27/01/2027"
   },
   "selicef": {
-   "valor": "indisponível",
+   "valor": "13,65% a.a.",
    "variacao": "",
-   "ref": ""
+   "ref": "18/12/2026"
   },
   "cdi": {
    "valor": "indisponível",
