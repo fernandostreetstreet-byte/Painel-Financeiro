@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T03:58:25.563483+00:00",
+ "atualizado": "2026-12-21T05:02:21.209162+00:00",
  "itens": {
   "ibov": {
    "valor": "165.061 pts",
@@ -9,12 +9,12 @@
   "usd": {
    "valor": "R$ 5,6782",
    "variacao": "+0,25%",
-   "ref": "21/12 00:36"
+   "ref": "21/12 01:16"
   },
   "eur": {
-   "valor": "R$ 6,0642",
-   "variacao": "-0,12%",
-   "ref": "21/12 00:58"
+   "valor": "R$ 6,0662",
+   "variacao": "-0,09%",
+   "ref": "21/12 01:43"
   },
   "sp500": {
    "valor": "7.301,33",
@@ -32,19 +32,19 @@
    "ref": "18/12 18:40"
   },
   "ouro": {
-   "valor": "US$ 3.670,80",
-   "variacao": "-0,19%",
-   "ref": "21/12 00:48"
+   "valor": "US$ 3.686,40",
+   "variacao": "+0,23%",
+   "ref": "21/12 01:51"
   },
   "brent": {
-   "valor": "US$ 88,11",
-   "variacao": "-2,12%",
-   "ref": "21/12 00:34"
+   "valor": "US$ 88,40",
+   "variacao": "-1,80%",
+   "ref": "21/12 01:51"
   },
   "btc": {
-   "valor": "US$ 45.530",
-   "variacao": "-3,22%",
-   "ref": "21/12 00:57"
+   "valor": "US$ 45.635",
+   "variacao": "-3,00%",
+   "ref": "21/12 02:02"
   },
   "cme": {
    "valor": "R$ 5,6818",
@@ -62,79 +62,79 @@
    "ref": "6L máx US$ 0,1762 · 17/12 21h a 18/12 08h"
   },
   "selic": {
-   "valor": "indisponível",
+   "valor": "13,75% a.a.",
    "variacao": "",
-   "ref": ""
+   "ref": "27/01/2027"
   },
   "selicef": {
-   "valor": "indisponível",
+   "valor": "13,65% a.a.",
    "variacao": "",
-   "ref": ""
+   "ref": "18/12/2026"
   },
   "cdi": {
-   "valor": "indisponível",
+   "valor": "13,65% a.a.",
    "variacao": "",
-   "ref": ""
+   "ref": "17/12/2026"
   },
   "cdid": {
-   "valor": "indisponível",
+   "valor": "0,0508% ao dia",
    "variacao": "",
-   "ref": ""
+   "ref": "17/12/2026"
   },
   "ipcam": {
-   "valor": "indisponível",
+   "valor": "0,36%",
    "variacao": "",
-   "ref": ""
+   "ref": "01/11/2026"
   },
   "ipca": {
-   "valor": "indisponível",
+   "valor": "4,82%",
    "variacao": "",
-   "ref": ""
+   "ref": "01/11/2026"
   },
   "ipcaa": {
-   "valor": "indisponível",
+   "valor": "4,47%",
    "variacao": "",
-   "ref": ""
+   "ref": "até 11/2026"
   },
   "focusipca26": {
-   "valor": "indisponível",
+   "valor": "5,20%",
    "variacao": "",
-   "ref": ""
+   "ref": "Focus de 2026-12-11"
   },
   "focusipca27": {
-   "valor": "indisponível",
+   "valor": "5,32%",
    "variacao": "",
-   "ref": ""
+   "ref": "Focus de 2026-12-11"
   },
   "focusselic26": {
-   "valor": "indisponível",
+   "valor": "13,75%",
    "variacao": "",
-   "ref": ""
+   "ref": "Focus de 2026-12-09"
   },
   "focusselic27": {
-   "valor": "indisponível",
+   "valor": "13,00%",
    "variacao": "",
-   "ref": ""
+   "ref": "Focus de 2026-12-11"
   },
   "focuscambio26": {
-   "valor": "indisponível",
+   "valor": "R$ 5,60",
    "variacao": "",
-   "ref": ""
+   "ref": "Focus de 2026-12-11"
   },
   "focuscambio27": {
-   "valor": "indisponível",
+   "valor": "R$ 5,50",
    "variacao": "",
-   "ref": ""
+   "ref": "Focus de 2026-12-11"
   },
   "focuspib26": {
-   "valor": "indisponível",
+   "valor": "1,70%",
    "variacao": "",
-   "ref": ""
+   "ref": "Focus de 2026-12-11"
   },
   "focuspib27": {
-   "valor": "indisponível",
+   "valor": "0,70%",
    "variacao": "",
-   "ref": ""
+   "ref": "Focus de 2026-12-11"
   }
  }
 }
