@@ -1,20 +1,20 @@
 {
- "atualizado": "2026-12-23T13:01:46.808020+00:00",
+ "atualizado": "2026-12-23T14:05:07.475513+00:00",
  "itens": {
   "ibov": {
-   "valor": "165.945 pts",
-   "variacao": "-0,86%",
-   "ref": "22/12 18:18"
+   "valor": "165.736 pts",
+   "variacao": "-0,99%",
+   "ref": "23/12 10:49"
   },
   "usd": {
-   "valor": "R$ 5,6439",
-   "variacao": "+0,06%",
-   "ref": "23/12 10:01"
+   "valor": "R$ 5,6675",
+   "variacao": "+0,48%",
+   "ref": "23/12 11:04"
   },
   "eur": {
-   "valor": "R$ 6,0202",
-   "variacao": "-0,19%",
-   "ref": "23/12 09:58"
+   "valor": "R$ 6,0440",
+   "variacao": "+0,21%",
+   "ref": "23/12 11:03"
   },
   "sp500": {
    "valor": "7.318,07",
@@ -32,24 +32,24 @@
    "ref": "22/12 18:37"
   },
   "ouro": {
-   "valor": "US$ 3.616,40",
-   "variacao": "+0,25%",
-   "ref": "23/12 09:51"
+   "valor": "US$ 3.596,50",
+   "variacao": "-0,30%",
+   "ref": "23/12 10:54"
   },
   "brent": {
-   "valor": "US$ 89,01",
-   "variacao": "-5,21%",
-   "ref": "23/12 09:51"
+   "valor": "US$ 88,97",
+   "variacao": "-5,25%",
+   "ref": "23/12 10:54"
   },
   "btc": {
-   "valor": "US$ 47.193",
-   "variacao": "-1,65%",
-   "ref": "23/12 10:01"
+   "valor": "US$ 46.835",
+   "variacao": "-2,39%",
+   "ref": "23/12 11:04"
   },
   "cme": {
-   "valor": "R$ 5,6465",
+   "valor": "R$ 5,6721",
    "variacao": "",
-   "ref": "6L: US$ 0,1771"
+   "ref": "6L: US$ 0,1763"
   },
   "cmemax": {
    "valor": "R$ 5,6689",
@@ -87,14 +87,14 @@
    "ref": "01/11/2026"
   },
   "ipca": {
-   "valor": "4,82%",
-   "variacao": "",
-   "ref": "01/11/2026"
-  },
-  "ipcaa": {
    "valor": "indisponível",
    "variacao": "",
    "ref": ""
+  },
+  "ipcaa": {
+   "valor": "4,47%",
+   "variacao": "",
+   "ref": "até 11/2026"
   },
   "focusipca26": {
    "valor": "5,20%",
