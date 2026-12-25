@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T10:49:57.839007+00:00",
+ "atualizado": "2026-12-25T11:44:56.868339+00:00",
  "itens": {
   "ibov": {
    "valor": "166.987 pts",
@@ -9,7 +9,7 @@
   "usd": {
    "valor": "R$ 5,6420",
    "variacao": "-0,06%",
-   "ref": "25/12 06:45"
+   "ref": "25/12 07:58"
   },
   "eur": {
    "valor": "R$ 6,0431",
@@ -42,9 +42,9 @@
    "ref": "24/12 15:43"
   },
   "btc": {
-   "valor": "US$ 50.480",
-   "variacao": "+2,63%",
-   "ref": "25/12 07:49"
+   "valor": "US$ 50.297",
+   "variacao": "+2,26%",
+   "ref": "25/12 08:44"
   },
   "cme": {
    "valor": "R$ 5,6513",
@@ -52,14 +52,14 @@
    "ref": "6L: US$ 0,1769"
   },
   "cmemax": {
-   "valor": "R$ 5,6545",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "6L mín US$ 0,1769 · 23/12 21h a 24/12 08h"
+   "ref": ""
   },
   "cmemin": {
-   "valor": "R$ 5,6465",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "6L máx US$ 0,1771 · 23/12 21h a 24/12 08h"
+   "ref": ""
   },
   "selic": {
    "valor": "13,75% a.a.",
