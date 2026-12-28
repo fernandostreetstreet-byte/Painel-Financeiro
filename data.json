@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T01:13:01.103801+00:00",
+ "atualizado": "2026-12-28T02:55:41.052833+00:00",
  "itens": {
   "ibov": {
    "valor": "166.987 pts",
@@ -9,12 +9,12 @@
   "usd": {
    "valor": "R$ 5,6487",
    "variacao": "+0,06%",
-   "ref": "27/12 21:42"
+   "ref": "27/12 23:31"
   },
   "eur": {
-   "valor": "R$ 6,0425",
-   "variacao": "+0,37%",
-   "ref": "27/12 22:10"
+   "valor": "R$ 6,0362",
+   "variacao": "+0,26%",
+   "ref": "27/12 23:50"
   },
   "sp500": {
    "valor": "7.430,93",
@@ -32,24 +32,24 @@
    "ref": "24/12 15:50"
   },
   "ouro": {
-   "valor": "US$ 3.651,50",
-   "variacao": "+0,13%",
-   "ref": "27/12 22:02"
+   "valor": "US$ 3.614,40",
+   "variacao": "-0,89%",
+   "ref": "27/12 23:45"
   },
   "brent": {
-   "valor": "US$ 87,28",
-   "variacao": "-3,88%",
-   "ref": "27/12 22:02"
+   "valor": "US$ 88,52",
+   "variacao": "-2,51%",
+   "ref": "27/12 23:45"
   },
   "btc": {
-   "valor": "US$ 49.259",
-   "variacao": "-0,08%",
-   "ref": "27/12 22:12"
+   "valor": "US$ 48.503",
+   "variacao": "-1,61%",
+   "ref": "27/12 23:55"
   },
   "cme": {
-   "valor": "R$ 5,6577",
+   "valor": "R$ 5,6673",
    "variacao": "",
-   "ref": "6L: US$ 0,1767"
+   "ref": "6L: US$ 0,1764"
   },
   "cmemax": {
    "valor": "indisponível",
@@ -67,9 +67,9 @@
    "ref": "27/01/2027"
   },
   "selicef": {
-   "valor": "indisponível",
+   "valor": "13,65% a.a.",
    "variacao": "",
-   "ref": ""
+   "ref": "24/12/2026"
   },
   "cdi": {
    "valor": "13,65% a.a.",
