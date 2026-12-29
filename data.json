@@ -1,50 +1,50 @@
 {
- "atualizado": "2026-12-29T17:50:37.663428+00:00",
+ "atualizado": "2026-12-29T18:57:17.787930+00:00",
  "itens": {
   "ibov": {
-   "valor": "168.289 pts",
-   "variacao": "+0,77%",
-   "ref": "29/12 14:35"
+   "valor": "168.677 pts",
+   "variacao": "+1,01%",
+   "ref": "29/12 15:42"
   },
   "usd": {
-   "valor": "R$ 5,6769",
-   "variacao": "+0,53%",
-   "ref": "29/12 14:50"
+   "valor": "R$ 5,6740",
+   "variacao": "+0,48%",
+   "ref": "29/12 15:57"
   },
   "eur": {
-   "valor": "R$ 6,0359",
-   "variacao": "-0,11%",
-   "ref": "29/12 14:45"
+   "valor": "R$ 6,0337",
+   "variacao": "-0,14%",
+   "ref": "29/12 15:55"
   },
   "sp500": {
-   "valor": "7.390,87",
-   "variacao": "-0,38%",
-   "ref": "29/12 14:50"
+   "valor": "7.384,23",
+   "variacao": "-0,47%",
+   "ref": "29/12 15:57"
   },
   "nasdaq": {
-   "valor": "24.981,20",
-   "variacao": "-0,44%",
-   "ref": "29/12 14:50"
+   "valor": "24.930,12",
+   "variacao": "-0,64%",
+   "ref": "29/12 15:57"
   },
   "dow": {
-   "valor": "50.410,63",
-   "variacao": "-0,14%",
-   "ref": "29/12 14:50"
+   "valor": "50.383,28",
+   "variacao": "-0,20%",
+   "ref": "29/12 15:57"
   },
   "ouro": {
-   "valor": "US$ 3.566,00",
-   "variacao": "-1,03%",
-   "ref": "29/12 14:40"
+   "valor": "US$ 3.560,60",
+   "variacao": "-1,18%",
+   "ref": "29/12 15:47"
   },
   "brent": {
-   "valor": "US$ 87,66",
-   "variacao": "-2,76%",
-   "ref": "29/12 14:40"
+   "valor": "US$ 87,22",
+   "variacao": "-3,25%",
+   "ref": "29/12 15:47"
   },
   "btc": {
-   "valor": "US$ 48.024",
-   "variacao": "-1,92%",
-   "ref": "29/12 14:50"
+   "valor": "US$ 47.928",
+   "variacao": "-2,12%",
+   "ref": "29/12 15:57"
   },
   "cme": {
    "valor": "R$ 5,6786",
@@ -67,14 +67,14 @@
    "ref": "27/01/2027"
   },
   "selicef": {
-   "valor": "indisponível",
-   "variacao": "",
-   "ref": ""
-  },
-  "cdi": {
    "valor": "13,65% a.a.",
    "variacao": "",
    "ref": "28/12/2026"
+  },
+  "cdi": {
+   "valor": "indisponível",
+   "variacao": "",
+   "ref": ""
   },
   "cdid": {
    "valor": "0,0508% ao dia",
