@@ -1,35 +1,35 @@
 {
- "atualizado": "2026-12-30T15:54:50.208778+00:00",
+ "atualizado": "2026-12-30T16:52:38.285934+00:00",
  "itens": {
   "ibov": {
-   "valor": "168.406 pts",
-   "variacao": "+0,11%",
-   "ref": "30/12 12:39"
+   "valor": "168.373 pts",
+   "variacao": "+0,09%",
+   "ref": "30/12 13:37"
   },
   "usd": {
-   "valor": "R$ 5,6817",
-   "variacao": "+0,08%",
-   "ref": "30/12 12:54"
+   "valor": "R$ 5,7015",
+   "variacao": "+0,43%",
+   "ref": "30/12 13:52"
   },
   "eur": {
-   "valor": "R$ 6,0322",
-   "variacao": "-0,35%",
-   "ref": "30/12 12:50"
+   "valor": "R$ 6,0467",
+   "variacao": "-0,11%",
+   "ref": "30/12 13:50"
   },
   "sp500": {
-   "valor": "7.369,67",
-   "variacao": "-0,32%",
-   "ref": "30/12 12:54"
+   "valor": "7.350,16",
+   "variacao": "-0,58%",
+   "ref": "30/12 13:52"
   },
   "nasdaq": {
-   "valor": "24.844,43",
-   "variacao": "-0,37%",
-   "ref": "30/12 12:54"
+   "valor": "24.781,84",
+   "variacao": "-0,62%",
+   "ref": "30/12 13:52"
   },
   "dow": {
-   "valor": "50.231,72",
-   "variacao": "-0,44%",
-   "ref": "30/12 12:54"
+   "valor": "50.115,26",
+   "variacao": "-0,68%",
+   "ref": "30/12 13:52"
   },
   "ouro": {
    "valor": "indisponível",
@@ -37,29 +37,29 @@
    "ref": ""
   },
   "brent": {
-   "valor": "US$ 84,99",
-   "variacao": "-4,90%",
-   "ref": "30/12 12:44"
+   "valor": "indisponível",
+   "variacao": "",
+   "ref": ""
   },
   "btc": {
-   "valor": "US$ 48.835",
-   "variacao": "+1,67%",
-   "ref": "30/12 12:54"
+   "valor": "US$ 48.715",
+   "variacao": "+1,42%",
+   "ref": "30/12 13:52"
   },
   "cme": {
-   "valor": "R$ 5,7176",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "6L: US$ 0,1749"
+   "ref": ""
   },
   "cmemax": {
-   "valor": "R$ 5,7537",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "6L mín US$ 0,1738 · 29/12 21h a 30/12 08h"
+   "ref": ""
   },
   "cmemin": {
-   "valor": "R$ 5,6899",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "6L máx US$ 0,1758 · 29/12 21h a 30/12 08h"
+   "ref": ""
   },
   "selic": {
    "valor": "13,75% a.a.",
