@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T21:45:54.883238+00:00",
+ "atualizado": "2026-12-30T22:45:57.417998+00:00",
  "itens": {
   "ibov": {
    "valor": "168.104 pts",
@@ -9,12 +9,12 @@
   "usd": {
    "valor": "R$ 5,7054",
    "variacao": "+0,50%",
-   "ref": "30/12 18:30"
+   "ref": "30/12 18:59"
   },
   "eur": {
-   "valor": "R$ 6,0478",
-   "variacao": "-0,09%",
-   "ref": "30/12 18:45"
+   "valor": "R$ 6,0493",
+   "variacao": "-0,07%",
+   "ref": "30/12 19:25"
   },
   "sp500": {
    "valor": "7.331,44",
@@ -24,7 +24,7 @@
   "nasdaq": {
    "valor": "24.729,82",
    "variacao": "-0,83%",
-   "ref": "30/12 18:45"
+   "ref": "30/12 19:15"
   },
   "dow": {
    "valor": "49.962,51",
@@ -42,9 +42,9 @@
    "ref": ""
   },
   "btc": {
-   "valor": "US$ 48.981",
-   "variacao": "+1,97%",
-   "ref": "30/12 18:45"
+   "valor": "US$ 49.771",
+   "variacao": "+3,62%",
+   "ref": "30/12 19:45"
   },
   "cme": {
    "valor": "indisponível",
@@ -72,9 +72,9 @@
    "ref": "30/12/2026"
   },
   "cdi": {
-   "valor": "indisponível",
+   "valor": "13,65% a.a.",
    "variacao": "",
-   "ref": ""
+   "ref": "29/12/2026"
   },
   "cdid": {
    "valor": "0,0508% ao dia",
@@ -92,9 +92,9 @@
    "ref": ""
   },
   "ipcaa": {
-   "valor": "indisponível",
+   "valor": "4,47%",
    "variacao": "",
-   "ref": ""
+   "ref": "até 11/2026"
   },
   "focusipca26": {
    "valor": "5,21%",
