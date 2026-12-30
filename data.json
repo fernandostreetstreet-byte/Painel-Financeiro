@@ -1,35 +1,35 @@
 {
- "atualizado": "2026-12-30T17:49:29.006569+00:00",
+ "atualizado": "2026-12-30T18:55:57.661057+00:00",
  "itens": {
   "ibov": {
-   "valor": "168.388 pts",
-   "variacao": "+0,10%",
-   "ref": "30/12 14:34"
+   "valor": "168.217 pts",
+   "variacao": "-0,00%",
+   "ref": "30/12 15:40"
   },
   "usd": {
-   "valor": "R$ 5,7170",
-   "variacao": "+0,70%",
-   "ref": "30/12 14:49"
+   "valor": "R$ 5,7239",
+   "variacao": "+0,82%",
+   "ref": "30/12 15:55"
   },
   "eur": {
-   "valor": "R$ 6,0575",
-   "variacao": "+0,07%",
-   "ref": "30/12 14:45"
+   "valor": "R$ 6,0712",
+   "variacao": "+0,30%",
+   "ref": "30/12 15:50"
   },
   "sp500": {
-   "valor": "7.338,04",
-   "variacao": "-0,75%",
-   "ref": "30/12 14:49"
+   "valor": "7.319,17",
+   "variacao": "-1,00%",
+   "ref": "30/12 15:55"
   },
   "nasdaq": {
-   "valor": "24.727,71",
-   "variacao": "-0,84%",
-   "ref": "30/12 14:49"
+   "valor": "24.647,51",
+   "variacao": "-1,16%",
+   "ref": "30/12 15:55"
   },
   "dow": {
-   "valor": "50.060,34",
-   "variacao": "-0,78%",
-   "ref": "30/12 14:49"
+   "valor": "49.963,27",
+   "variacao": "-0,98%",
+   "ref": "30/12 15:55"
   },
   "ouro": {
    "valor": "indisponível",
@@ -42,9 +42,9 @@
    "ref": ""
   },
   "btc": {
-   "valor": "US$ 48.534",
-   "variacao": "+1,04%",
-   "ref": "30/12 14:49"
+   "valor": "US$ 48.301",
+   "variacao": "+0,56%",
+   "ref": "30/12 15:55"
   },
   "cme": {
    "valor": "indisponível",
@@ -72,14 +72,14 @@
    "ref": "29/12/2026"
   },
   "cdi": {
-   "valor": "13,65% a.a.",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "29/12/2026"
+   "ref": ""
   },
   "cdid": {
-   "valor": "0,0508% ao dia",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "29/12/2026"
+   "ref": ""
   },
   "ipcam": {
    "valor": "0,36%",
@@ -92,9 +92,9 @@
    "ref": "01/11/2026"
   },
   "ipcaa": {
-   "valor": "4,47%",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "até 11/2026"
+   "ref": ""
   },
   "focusipca26": {
    "valor": "5,21%",
