@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30T11:47:01.993004+00:00",
+ "atualizado": "2026-12-30T12:59:23.813054+00:00",
  "itens": {
   "ibov": {
    "valor": "168.225 pts",
@@ -7,14 +7,14 @@
    "ref": "29/12 18:18"
   },
   "usd": {
-   "valor": "R$ 5,6771",
-   "variacao": "-0,00%",
-   "ref": "30/12 08:37"
+   "valor": "R$ 5,6523",
+   "variacao": "-0,44%",
+   "ref": "30/12 09:59"
   },
   "eur": {
-   "valor": "R$ 6,0204",
-   "variacao": "-0,54%",
-   "ref": "30/12 08:45"
+   "valor": "R$ 5,9951",
+   "variacao": "-0,96%",
+   "ref": "30/12 09:55"
   },
   "sp500": {
    "valor": "7.393,40",
@@ -32,24 +32,24 @@
    "ref": "29/12 18:37"
   },
   "ouro": {
-   "valor": "US$ 3.550,50",
-   "variacao": "-0,38%",
-   "ref": "30/12 08:36"
+   "valor": "US$ 3.539,40",
+   "variacao": "-0,70%",
+   "ref": "30/12 09:49"
   },
   "brent": {
-   "valor": "US$ 85,20",
-   "variacao": "-4,67%",
-   "ref": "30/12 08:36"
+   "valor": "US$ 85,15",
+   "variacao": "-4,72%",
+   "ref": "30/12 09:49"
   },
   "btc": {
-   "valor": "US$ 48.802",
-   "variacao": "+1,60%",
-   "ref": "30/12 08:46"
+   "valor": "US$ 48.632",
+   "variacao": "+1,25%",
+   "ref": "30/12 09:59"
   },
   "cme": {
-   "valor": "R$ 5,7208",
+   "valor": "R$ 5,6980",
    "variacao": "",
-   "ref": "6L: US$ 0,1748"
+   "ref": "6L: US$ 0,1755"
   },
   "cmemax": {
    "valor": "R$ 5,7537",
@@ -72,14 +72,14 @@
    "ref": "29/12/2026"
   },
   "cdi": {
-   "valor": "indisponível",
+   "valor": "13,65% a.a.",
    "variacao": "",
-   "ref": ""
+   "ref": "29/12/2026"
   },
   "cdid": {
    "valor": "0,0508% ao dia",
    "variacao": "",
-   "ref": "28/12/2026"
+   "ref": "29/12/2026"
   },
   "ipcam": {
    "valor": "0,36%",
@@ -87,14 +87,14 @@
    "ref": "01/11/2026"
   },
   "ipca": {
-   "valor": "indisponível",
+   "valor": "4,82%",
    "variacao": "",
-   "ref": ""
+   "ref": "01/11/2026"
   },
   "ipcaa": {
-   "valor": "indisponível",
+   "valor": "4,47%",
    "variacao": "",
-   "ref": ""
+   "ref": "até 11/2026"
   },
   "focusipca26": {
    "valor": "5,21%",
