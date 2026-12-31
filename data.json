@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T02:55:59.796515+00:00",
+ "atualizado": "2026-12-31T03:56:41.253380+00:00",
  "itens": {
   "ibov": {
    "valor": "168.104 pts",
@@ -12,9 +12,9 @@
    "ref": "30/12 23:36"
   },
   "eur": {
-   "valor": "R$ 6,0592",
-   "variacao": "+0,58%",
-   "ref": "30/12 23:55"
+   "valor": "R$ 6,0581",
+   "variacao": "+0,56%",
+   "ref": "31/12 00:05"
   },
   "sp500": {
    "valor": "7.331,44",
@@ -42,9 +42,9 @@
    "ref": ""
   },
   "btc": {
-   "valor": "US$ 50.969",
-   "variacao": "+6,11%",
-   "ref": "30/12 23:55"
+   "valor": "US$ 51.056",
+   "variacao": "+6,29%",
+   "ref": "31/12 00:56"
   },
   "cme": {
    "valor": "indisponível",
@@ -92,9 +92,9 @@
    "ref": "01/11/2026"
   },
   "ipcaa": {
-   "valor": "indisponível",
+   "valor": "4,47%",
    "variacao": "",
-   "ref": ""
+   "ref": "até 11/2026"
   },
   "focusipca26": {
    "valor": "5,21%",
