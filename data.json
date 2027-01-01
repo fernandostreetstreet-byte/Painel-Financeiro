@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T16:51:23.881872+00:00",
+ "atualizado": "2027-01-01T17:41:17.953559+00:00",
  "itens": {
   "ibov": {
    "valor": "168.104 pts",
@@ -42,9 +42,9 @@
    "ref": ""
   },
   "btc": {
-   "valor": "US$ 49.050",
-   "variacao": "-0,55%",
-   "ref": "01/01 13:51"
+   "valor": "US$ 49.223",
+   "variacao": "-0,20%",
+   "ref": "01/01 14:41"
   },
   "cme": {
    "valor": "indisponível",
@@ -87,9 +87,9 @@
    "ref": "01/11/2026"
   },
   "ipca": {
-   "valor": "indisponível",
+   "valor": "4,82%",
    "variacao": "",
-   "ref": ""
+   "ref": "01/11/2026"
   },
   "ipcaa": {
    "valor": "4,47%",
