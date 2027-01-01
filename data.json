@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T05:03:12.217993+00:00",
+ "atualizado": "2027-01-01T06:00:00.137871+00:00",
  "itens": {
   "ibov": {
    "valor": "168.104 pts",
@@ -42,9 +42,9 @@
    "ref": ""
   },
   "btc": {
-   "valor": "US$ 49.049",
-   "variacao": "-1,78%",
-   "ref": "01/01 02:02"
+   "valor": "US$ 49.095",
+   "variacao": "-1,69%",
+   "ref": "01/01 02:59"
   },
   "cme": {
    "valor": "indisponível",
@@ -67,9 +67,9 @@
    "ref": "27/01/2027"
   },
   "selicef": {
-   "valor": "indisponível",
+   "valor": "13,65% a.a.",
    "variacao": "",
-   "ref": ""
+   "ref": "31/12/2026"
   },
   "cdi": {
    "valor": "13,65% a.a.",
@@ -87,9 +87,9 @@
    "ref": "01/11/2026"
   },
   "ipca": {
-   "valor": "4,82%",
+   "valor": "indisponível",
    "variacao": "",
-   "ref": "01/11/2026"
+   "ref": ""
   },
   "ipcaa": {
    "valor": "4,47%",
